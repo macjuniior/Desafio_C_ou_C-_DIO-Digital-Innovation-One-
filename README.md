@@ -6,7 +6,7 @@ Este repositório contém a implementação do desafio de projeto proposto pela 
 
 ## 📋 Sobre o Desafio
 
-O objetivo deste projeto é aplicar os conceitos da **Programação Orientada a Aspectos (POA)** em conjunto com um paradigma primário — neste caso, a **Programação Orientada a Objetos (POO)** utilizando **Java** e a extensão **AspectJ**.
+O objetivo deste projeto é aplicar os conceitos da **Programação Orientada a Aspectos (POA)** em conjunto com um paradigma primário, a **Programação Orientada a Objetos (POO)** utilizando **Java** e a extensão **AspectJ**.
 
 ### 🎯 O Problema Proposto
 Em um sistema bancário, um cliente pode realizar saques em diferentes tipos de contas (*Corrente, Salário, Poupança, Investimento*). 
@@ -131,7 +131,7 @@ public class ContaInvestimento extends Conta {
 
 ### 2. Paradigma Orientado a Aspectos (AspectJ)
 
-Aqui está o coração do desafio. O aspecto intercepta **qualquer chamada** ao método `sacar(double)` em qualquer subclasse de `Conta` **antes** (`@Before` / `around`) que a execução ocorra.
+O aspecto intercepta **qualquer chamada** ao método `sacar(double)` em qualquer subclasse de `Conta` **antes** (`@Before` / `around`) que a execução ocorra.
 
 #### `VerificacaoSaldoAspect.aj` (Sintaxe AspectJ)
 ```java
